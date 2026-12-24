@@ -1,0 +1,12 @@
+apiVersion: v1 
+kind: Pod 
+metadata: 
+  name: lbpod 
+  labels:
+    app: lb 
+spec: 
+  containers:
+    - name: ecommerce-container
+      image: mayurpandit25/ecommerce-cartify:v2.0
+      ports:
+        - containerPort: 80

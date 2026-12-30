@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod 
+metadata: 
+  name: mypod 
+spec: 
+  nodeSelector: 
+    app: frontend
+  containers:
+    - name: nginx-container
+      image: nginx
+      ports:
+        - containerPort: 80
+
+#kubectl label node controlplane app=frontend
+#kubectl label node node01 app=backend
